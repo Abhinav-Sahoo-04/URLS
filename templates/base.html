@@ -1,0 +1,45 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URLS</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="logo">
+                <span>UR</span>
+                <span>LS</span>
+            </div>
+            <ul>
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'history' %}">History</a></li>
+            </ul>
+        </nav>
+        <h1 class="hero">
+            URL<span>S</span>
+        </h1>
+        <h3 class="sub-hero">URL SHORT</h3>
+        <h3 class="sub-hero sub-2"> <i class="ri-links-fill"></i> Short Your URL here</h3>
+        <div class="creater">
+            <span>ABHINAV</span> <p>SAHOO</p>
+        </div>
+        {% block content %}
+        {% endblock %}
+
+        </main>
+
+</body>
+
+</html>

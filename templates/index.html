@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+{% include 'alerts.html' %}
+        <form action="{% url 'home' %}" class="field" method="POST">
+            {% csrf_token %}
+            <input type="text" name="txtURL" placeholder="Enter your URL here">
+            <button type="submit">GO</button>
+        </form>
+{% endblock %}
+    
