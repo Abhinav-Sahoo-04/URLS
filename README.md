@@ -171,8 +171,8 @@ http://127.0.0.1:8000/
 
 **Abhinav Sahoo**
 
-- GitHub: https://github.com/your-github-username
-- LinkedIn: https://linkedin.com/in/your-linkedin
+- GitHub: https://github.com/Abhinav-Sahoo-04/
+- LinkedIn: https://linkedin.com/in/abhinav-sahoo-669816276/
 
 ---
 
