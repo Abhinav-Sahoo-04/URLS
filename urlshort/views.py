@@ -36,7 +36,6 @@ def home(request):
                 )
             return redirect("result",short_code)
         except ValidationError:
-            print("Invalid URL")
             messages.error(request,"Invalid URL")
             return redirect('home')
 
